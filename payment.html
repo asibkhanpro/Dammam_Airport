@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+
+  <!-- title -->
+  <title>Dammam Airport</title>
+
+  <!-- favicon -->
+  <link href="img/favicon.svg" type="image/png" rel="icon" >
+
+  <!-- all css here -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" >
+  <link rel="stylesheet" href="css/nice-select.css" >
+  <link rel="stylesheet" href="css/intlTelInput.css" >
+  <link rel="stylesheet" href="css/helper.css" >
+  <link rel="stylesheet" href="css/style.css" >
+  <link rel="stylesheet" href="css/responsive.css" >
+</head>
+
+<body class="body_sm2 d-flex align-items-center justify-content-center">
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader3">
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Header area -->
+  <header class="site_header">
+    <div class="container-fluid pl_32 pr_32">
+      <nav class="d-flex justify-content-between align-items-center pt_16 pb_16 pr_24 pl_24">
+        <a href="#" class="logo">
+          <img src="img/logo.svg" alt="logo" >
+        </a>
+         <div class="language_selector">
+          <div class="lang_select_btn">
+            <img src="img/usa.png" class="flag_img icon_32" alt="flag" >
+            <p class="f_600 flag_name ml_10 mr_15">Eng</p>
+            <img src="img/chevron-down.svg" class="chevron_down icon_16" alt="chevron">
+          </div>
+          <div class="language_wrap" style="display: none;">
+            <span class="language_overlay"></span>
+            <div class="language_selection pt_48 pb_48 pl_32 pr_32 bg-white">
+              <div class="select_lang_top">
+                <h4>Choose Language</h4>
+              </div>
+              <div class="select_lang_mid mt_25 mb_25">
+                <div class="select_lang d-flex align-items-center justify-content-between">
+                  <div class="sel_lang_left d-flex align-items-center">
+                    <img src="img/saudi.png" class="icon_40 flex_auto" alt="saudi" >
+                    <p>العربية</p>
+                    <span class="short_name d-none">عربى</span>
+                  </div>
+                  <div class="sel_lang_right">
+                    <img src="img/check.svg" class="icon_24" alt="check" >
+                  </div>
+                </div>
+                <div class="select_lang d-flex align-items-center justify-content-between">
+                  <div class="sel_lang_left d-flex align-items-center">
+                    <img src="img/chinese.png" class="icon_40 flex_auto" alt="chinese" >
+                    <p>中文</p>
+                    <span class="short_name d-none">中</span>
+                  </div>
+                  <div class="sel_lang_right">
+                    <img src="img/check.svg" class="icon_24" alt="check" >
+                  </div>
+                </div>
+                <div class="select_lang selected d-flex align-items-center justify-content-between">
+                  <div class="sel_lang_left d-flex align-items-center">
+                    <img src="img/usa.png" class="icon_40 flex_auto" alt="usa" >
+                    <p>English</p>
+                    <span class="short_name d-none">ENG</span>
+                  </div>
+                  <div class="sel_lang_right">
+                    <img src="img/check.svg" class="icon_24" alt="check" >
+                  </div>
+                </div>
+                <div class="select_lang d-flex align-items-center justify-content-between">
+                  <div class="sel_lang_left d-flex align-items-center">
+                    <img src="img/pak.png" class="icon_40 flex_auto" alt="pak" >
+                    <p>اردو</p>
+                    <span class="short_name d-none">اردو </span>
+                  </div>
+                  <div class="sel_lang_right">
+                    <img src="img/check.svg" class="icon_24" alt="check" >
+                  </div>
+                </div>
+                <div class="select_lang d-flex align-items-center justify-content-between">
+                  <div class="sel_lang_left d-flex align-items-center">
+                    <img src="img/ind.png" class="icon_40 flex_auto" alt="ind" >
+                    <p>भारतीय</p>
+                    <span class="short_name d-none">हि</span>
+                  </div>
+                  <div class="sel_lang_right">
+                    <img src="img/check.svg" class="icon_24" alt="check" >
+                  </div>
+                </div>
+              </div>
+              <div class="select_lang_bottom">
+                <button type="button" class="button apply_changes">
+                  <span>Apply</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- payment_area -->
+    <div class="form_box payment_area">
+      <div class="container">
+        <div class="form_content pb_48 pt_48 pl_48 pr_48 bg-white">
+          <div class="section_top text-center">
+            <h1 class="pb_16 title_40">Enter Payment Details</h1>
+            <p>
+              Complete your payment to activate the selected package
+            </p>
+          </div>
+
+          <!-- payement_top -->
+          <div class="payement_top">
+            <div class="pt_1 d-flex align-items-center justify-content-between pb_12">
+              <p>Package</p>
+              <a href="#">Change</a>
+            </div>
+            <div class="pt_2 d-flex align-items-center justify-content-between">
+              <div class="pt2_left">
+                <img src="img/hugeicons_clock-01.svg" class="icon_20" alt="hugeicons_clock">
+                <p>2 hours Standard Speed</p>
+              </div>
+              <p>15 SAR</p>
+            </div>
+          </div>
+
+          <!-- login content -->
+          <form action="POST" class="contact_form bgless_sm">
+            <div class="payment_form_top d-flex align-items-center justify-content-between">
+              <h2>Card Details</h2>
+                <div class="methodes d-flex align-items-center">
+                  <img src="img/method1.png" alt="method">
+                  <img src="img/method2.png" alt="method">
+                  <img src="img/method3.png" alt="method">
+                </div>
+            </div>
+            <div class="row pt_32 pb_20">
+              <div class="col-12">
+                <div class="form_group">
+                  <label for="c_number"><span class="d-none warning_msg">*</span> Card Number</label>
+                  <div class="position-relative">
+                    <input type="text" id="c_number" name="c_number" class="form_control mt_8 mb_8" placeholder="5324 0000 0000 0000">
+                    <img src="img/method2.png" class="mastercard input_right" alt="mastercard">
+                  </div>
+                  <p class="text_xsm d-none warning_msg"> Please Fill Card Number</p>
+                </div>
+              </div>
+              <div class="col-md-8 col-7">
+                <div class="form_group">
+                  <label for="Expire_date" ><span class="d-none warning_msg">*</span> Expire Date</label>
+                  <input type="text" id="Expire_date" name="Expire_date" class="form_control mt_8 mb_8" placeholder="MM/YY">
+                  <p class="text_xsm d-none warning_msg"> Please Fill The Expire Date</p>
+                </div>
+              </div>
+              <div class="col-md-4 col-5">
+                <div class="form_group">
+                  <label for="CVV" class="opacity0"><span class="d-none warning_msg">*</span> CVV</label>
+                  <input type="text" id="CVV" name="CVV" class="form_control mt_8 mb_8" placeholder="CVV">
+                  <p class="text_xsm d-none warning_msg"> Please Fill The CVV</p>
+                </div>
+              </div>
+            </div>
+            <div class="payment_btns">
+              <button class="button submit_button">
+                <span>Pay 15 SAR</span>
+              </button>
+              <button class="button black_button">
+                <img src="img/applePay.png" class="applePay" alt="applePay">
+              </button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- footer_area -->
+  <footer class="footer_area pt_24 pb_24">
+    <a href="#" class="bottom_img">
+      <img src="img/bottom_img.png" alt="bottom_img" >
+    </a>
+    <div class="container-fluid pl_65 pr_65">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="social_icons d-flex align-items-center">
+            <a href="#">
+              <img src="img/hugeicons_new-twitter-rectangle.svg" class="icon_24" alt="twitter" >
+            </a>
+            <a href="#">
+              <img src="img/hugeicons_facebook-01.svg" class="icon_24" alt="hugeicons_facebook" >
+            </a>
+            <a href="#">
+              <img src="img/hugeicons_youtube.svg" class="icon_24" alt="hugeicons_youtube" >
+            </a>
+            <a href="#">
+              <img src="img/hugeicons_instagram.svg" class="icon_24" alt="hugeicons_instagram" >
+            </a>
+            <a href="#">
+              <img src="img/hugeicons_linkedin-01.svg" class="icon_24" alt="hugeicons_linkedin" >
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="footer_mid d-flex justify-content-center w-100">
+            <a class="mr_10 text_lg text-white" href="www.dammamairports.sa">www.dammamairports.sa</a>
+            <a class="ml_10 text_lg text-white" href="#">@dammamairports</a>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="footer_end d-flex justify-content-end w-100">
+            <a href="#" class="underline text-white text_lg">Terms of service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- all js here -->
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="js/plugins.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,596 @@
+/* @media screen and (min-width: 1440px) and (min-height: 900px) {
+  .s_form_box,
+  .access_wifi {
+    position: fixed;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.9);
+    top: calc(50% - 4rem);
+  }
+
+  .details_area {
+    top: calc(50% - 8rem);
+  }
+} */
+
+/* @media screen and (min-width: 992px) and (max-width: 1439.98px) and (min-height: 550px) and (max-height: 899.98px) {
+  .s_form_box,
+  .access_wifi,
+  .sms_login {
+    position: fixed;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    top: calc(50% - 6rem);
+  }
+
+  .pass_box {
+    top: calc(50% - 8rem);
+    transform: translate(-50%, -50%) scale(0.7);
+  }
+
+  .upload_form {
+    height: 24rem;
+  }
+
+  .details_area {
+    top: calc(50% - 8rem);
+    transform: translate(-50%, -50%) scale(0.65);
+  }
+
+  .login_area {
+    top: calc(50% - 6rem);
+  }
+} */
+
+
+@media (min-width: 1440px) and (max-width: 1920px) {
+  .default_box.connected_box {
+    transform: scale(0.6) translateY(-9rem) !important;
+  }
+
+  .default_box {
+    transform: scale(0.75) translateY(-5rem) !important;
+  }
+}
+
+@media (min-width: 992px) {
+  html {
+    font-size: 0.694vw;
+  }
+
+  .container {
+    max-width: 138rem;
+  }
+
+  .access_box:hover>img {
+    transform: scale(1.1);
+  }
+
+  .default_box.connected_box {
+    transform: scale(0.6) translateY(-8rem);
+  }
+
+  .successfull_box {
+    transform: scale(0.95) translateY(-3rem);
+  }
+
+  .default_box.choose_package {
+    transform: scale(0.75) translateY(-5rem);
+  }
+}
+
+/* ------ Medium devices (tablets, 991px and down) -----*/
+@media (max-width: 991px) {
+  html {
+    font-size: 55%;
+  }
+
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container {
+    padding: 0 1.8rem;
+  }
+
+  /* footer_area */
+  .social_icons {
+    justify-content: center;
+  }
+
+  .footer_mid a {
+    font-size: 1.4rem;
+  }
+
+  .footer_end a {
+    font-size: 1.6rem;
+  }
+
+  .footer_end {
+    justify-content: center !important;
+  }
+
+  .footer_area {
+    padding: 1.5rem;
+  }
+
+  .footer_area .container-fluid {
+    padding: 0;
+  }
+
+  .footer_area .row {
+    gap: 0.5rem;
+  }
+
+  .bottom_img img {
+    width: 32.6rem;
+  }
+
+  .bottom_img {
+    top: -5.8rem;
+  }
+
+  /* =========== Access area ============= */
+  .access_box>img {
+    height: 20.7rem;
+    border-radius: 1.2rem;
+    object-fit: cover;
+  }
+
+  .access_inner {
+    position: relative;
+    margin: 0;
+    font-size: 1.4rem;
+    text-align: center;
+    justify-content: center !important;
+    border-radius: 1rem;
+    margin-top: 0.8rem;
+    font-weight: 500;
+    padding: 0.8rem 2rem;
+  }
+
+  .access_inner img {
+    display: none;
+  }
+
+  .access_wifi {
+    transform: scale(1) translateY(-3rem);
+  }
+
+  .access_box {
+    padding: 0.8rem;
+    background: #fff;
+    box-shadow: 0 1rem 0.7rem 0 rgb(28, 52, 76, 0.1);
+  }
+
+  .access_boxes .row {
+    --bs-gutter-x: 0.8rem;
+  }
+
+  .title_40 {
+    font-size: 2.8rem;
+    line-height: 1;
+  }
+
+  .access_wifi .section_top h1 {
+    padding-bottom: 0.8rem;
+  }
+
+  .access_inner p {
+    font-weight: 500;
+  }
+
+  .access_boxes {
+    padding: 1.8rem 0;
+  }
+
+  /* ========== SMS login ============= */
+  .sms_login {
+    transform: scale(1) translateY(-5rem);
+  }
+
+  .sms_login .form_content {
+    padding: 0;
+  }
+
+  .body_sm2 {
+    background-image: none;
+  }
+
+  /* ========== pass_box ============= */
+  .pass_box {
+    transform: scale(1) translateY(-5rem);
+  }
+
+  .qr_code {
+    width: 25rem;
+  }
+
+  .pass_box .form_content {
+    padding: 0;
+    background: transparent !important;
+  }
+
+  .qr_box {
+    background: #f2f2f2;
+    border-color: #c3c3c3;
+    padding: 2rem;
+  }
+
+  .pass_mid {
+    padding: 2.4rem 0;
+  }
+
+  .upload_content span.text_lg {
+    padding: 1.2rem 6rem;
+  }
+
+  .upload_form {
+    height: 24rem;
+  }
+
+  /* ============= verify_area ================ */
+  .verify_area {
+    transform: scale(1) translateY(-5rem);
+  }
+
+  /* ============= login_area ================ */
+  .login_area {
+    transform: scale(1) translateY(-5rem);
+  }
+
+  /* payment_area */
+  .form_box.payment_area {
+    transform: scale(0.9) translateY(-8rem);
+  }
+
+
+  /*============ asib ============ */
+  .default_box {
+    transform: scale(1) !important;
+  }
+
+  .details_area {
+    transform: scale(1) translateY(-5rem);
+  }
+}
+
+/*----- sm devices (tablets, 768px and up) -----*/
+@media (min-width: 768px) {
+
+  /* ============= Language selection ============== */
+  .language_selection {
+    padding: 1.2rem;
+    border-radius: 1.2rem;
+    background: #f2f2f2;
+    width: 24rem;
+  }
+
+  .select_lang_top {
+    display: none;
+  }
+
+  .select_lang_bottom {
+    display: none;
+  }
+
+  .select_lang_mid {
+    margin: 0;
+  }
+
+  .sel_lang_left p {
+    font-size: 1.6rem;
+  }
+
+  .select_lang {
+    height: 6rem;
+  }
+}
+
+/*----- sm devices (tablets, 767px and down) -----*/
+@media (max-width: 767px) {
+
+  /* ============ default styles ============ */
+  html {
+    font-size: 62.5%;
+  }
+
+  /* =========== Language selection ============ */
+  .logo img {
+    width: 13.8rem;
+  }
+
+  .site_header .container-fluid {
+    padding: 0 1.8rem;
+  }
+
+  .site_header nav {
+    padding: 0;
+  }
+
+  .form_content {
+    padding: 1.2rem;
+  }
+
+  .contact_form .row {
+    padding: 1.6rem 0;
+    --bs-gutter-y: 1.6rem;
+  }
+
+  .login_area .form_content {
+    padding: 0;
+  }
+
+  /* ================ */
+  .language_wrap {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    height: 100%;
+    left: 0;
+  }
+
+  .language_selection {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+  }
+
+  .language_overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    z-index: 1;
+    background: #00000050;
+  }
+
+  .access_content {
+    width: 100%;
+  }
+
+  .qr_code {
+    width: 20rem;
+  }
+
+  .qr_box {
+    padding: 1.5rem;
+  }
+
+  .pass_mid {
+    padding: 1.6rem 0;
+  }
+
+  /* payment_area */
+  .form_box.payment_area {
+    transform: scale(1) translateY(-5rem);
+  }
+
+  .body_sm2 .form_content {
+    padding: 0;
+  }
+
+  .details_area {
+    transform: scale(1) translateY(-5rem);
+  }
+
+  .verify_bottom {
+    padding-top: 3rem;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+
+
+  /* ---------------asib khan------------- */
+  .success_content {
+    padding: 1.2rem;
+  }
+
+  .spinner {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+
+  .spinner div {
+    transform-origin: 17.5px 17.5px;
+  }
+
+  .spinner div:after {
+    left: 16.5px;
+  }
+
+  .spinner div::after {
+    top: 0;
+    left: 1.3rem;
+    width: .4rem;
+    height: 1rem;
+  }
+
+  .white_box_2 {
+    background: transparent !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  .boarding_button {
+    display: block !important;
+  }
+
+  .boarding_button .button:first-child {
+    margin-bottom: 1.2rem;
+  }
+
+  .box h3 {
+    font-size: 1.8rem;
+  }
+
+  .success_boxes {
+    margin-bottom: 2.2rem;
+  }
+
+  .box.paid {
+    margin-bottom: 1.5rem;
+    padding: .4rem;
+  }
+
+  .box .button {
+    padding: 0 1rem;
+  }
+
+  .paid-items {
+    display: flex;
+  }
+
+  .paid-price {
+    width: 50%;
+    height: 8rem;
+  }
+
+  .box .paid-items h4 {
+    color: #fff;
+    font-size: 2.4rem;
+  }
+
+  .paid_title {
+    width: 50%;
+  }
+
+  .default_box {
+    transform: scale(1) translateY(-3rem) !important;
+  }
+
+  .payment_success_box .success_content {
+    padding: 0;
+    box-shadow: none;
+}
+}
+
+/*----- xs devices (landscape phones, 575px and down) -----*/
+@media (max-width: 575px) {
+  html {
+    font-size: 2.48vw;
+  }
+
+  .form_control,
+  .button,
+  .pt_2 {
+    height: 5rem;
+    border-radius: 0.8rem;
+  }
+
+  .payement_top {
+    padding: 1.4rem 0;
+    margin-bottom: 1rem;
+  }
+}
+
+@media screen and (max-height: 700px) and (max-width: 575px) {
+
+  body {
+    line-height: 1.15;
+    font-size: 1.4rem;
+  }
+
+  .form_control,
+  .button,
+  .pt_2 {
+    height: 3.8rem;
+    border-radius: 0.8rem;
+  }
+
+  .form_control,
+  .button,
+  .form_control::placeholder {
+    font-size: 1.4rem;
+  }
+
+  .payment_area .contact_form .row {
+    --bs-gutter-y: 0.8rem;
+  }
+
+  .black_button img {
+    width: 4rem;
+  }
+
+  .payement_top {
+    padding: 0.6rem 0 1.4rem 0;
+  }
+
+  .section_top .title_40 {
+    padding-bottom: 0.8rem;
+    font-size: 2.8rem;
+  }
+
+  .payment_btns {
+    gap: 0.8rem;
+  }
+
+  .payment_area .contact_form .row {
+    padding: 0.8rem 0;
+  }
+
+  .pt_2 p {
+    font-size: 1.4rem;
+    line-height: 1.1;
+  }
+
+  .contact_form .row {
+    padding: 0.8rem 0;
+    --bs-gutter-y: 0.8rem;
+  }
+
+  .checkbox-label span {
+    font-size: 1.4rem;
+  }
+
+  .checkbox-label {
+    margin-bottom: 0.5rem;
+  }
+
+  .connect_main_img img {
+    width: 21rem;
+  }
+
+  .boarding_button .button:first-child {
+    margin-bottom: 1.2rem;
+    padding: 1.3rem 0;
+  }
+
+  .success_boxes .device_con img {
+    width: 3rem;
+    margin-right: 1rem;
+  }
+
+  .loading-box {
+    padding: 1rem 0;
+  }
+
+  .form_code .form_control {
+    width: 3.8rem;
+  }
+
+  .paid-price {
+    height: 7rem;
+}
+
+.box .paid-items h3 {
+    padding-bottom: 0;
+}
+
+h1.pb_16 {
+    padding-bottom: 0.6rem;
+}
+
+.success_boxes {
+    margin-bottom: 0.8rem;
+}
+
+.paid-items {
+    margin-bottom: 0.6rem;
+}
+}
